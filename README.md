@@ -1,28 +1,41 @@
-# Hi, I'm Corn Han 👋 
+# Corn Han (韩朋朋)
 
-### 👨‍💻 Senior Frontend Engineer | Web3 & DeFi | React Expert
+**Senior Full-Stack Engineer & AI Agent Systems Engineer**
 
-I am a Senior Frontend Engineer with **9 years of experience** specializing in building robust, high-performance web applications. My expertise is focused on **Real-time Trading Interfaces** and **Enterprise-level Frontend Infrastructure**.
+I build production AI Agent systems and high-performance full-stack platforms for real-time FinTech and Web3.
 
-> **Note on Legacy Account:** I recently migrated my primary activity to this account. My 9-year legacy profile (**[@CornHpp](https://github.com/CornHpp)**, est. 2016) is currently undergoing a security review due to long-term inactivity. Please visit my **[LinkedIn](https://www.linkedin.com/in/corn-web3)** for my full career history at **Huawei** and **BYDFi**.
+Corn Han is my primary English professional name. My Chinese legal name is **韩朋朋**, and my scholarly work may also appear under **Pengpeng Han** or **Han Pengpeng**.
 
----
+[Official website](https://cornhan.com) ·
+[Media kit](https://cornhan.com/media) ·
+[LinkedIn](https://www.linkedin.com/in/corn-web3) ·
+[Email](mailto:ujcxiigmcjx@gmail.com)
 
-### 🛡️ Technical Expertise
-- **High-Frequency Trading UIs:** Proficient in developing low-latency trading dashboards at **BYDFi**, specializing in **WebSocket** data streaming, **TradingView** integration, and optimizing complex re-rendering logic for order books.
-- **Modular UI Architecture:** Strong background in building and maintaining **Enterprise Component Libraries** (Ex-Huawei), focusing on code reusability, TypeScript type safety, and cross-team developer experience.
-- **Web3 Integration:** Experienced in building DApps with modern stacks like **Wagmi, Viem, and Ethers.js**, handling complex wallet states and on-chain data interactions.
+## Engineering focus
 
-### 🛠 Tech Stack
-- **Languages & Frameworks:** React, Next.js (App Router), TypeScript, JavaScript (ES6+)
-- **Styling & UI:** Tailwind CSS, Shadcn/UI, Framer Motion, CSS-in-JS
-- **Web3 & Data:** Viem, Wagmi, Ethers.js, The Graph, WebSockets, TanStack Query
-- **Backend Knowledge:** Node.js (NestJS), Java (Spring Boot)
+- **Production AI Agents:** LLM applications, MCP, RAG, tool orchestration, memory, observability, and multi-agent systems.
+- **Full-Stack Systems:** React, Next.js, TypeScript, Node.js, Python, APIs, databases, and cloud delivery.
+- **Real-Time FinTech:** low-latency market-data interfaces, streaming systems, financial visualization, and cross-terminal performance.
+- **Web3 Infrastructure:** EVM and Solana applications, smart contracts, decentralized identity, and programmable finance.
 
----
+## Selected public work
 
-### 🤝 What I Value
-I believe in **Clean Code**, **Performance First**, and **User-Centric Design**. I enjoy solving tricky CSS issues as much as architecting complex data-fetching logic. My goal is to build Web3 products that feel as polished and fast as the best Web2 apps.
+- [Levia Agent Ecosystem](https://github.com/Levia-is-us/Levia-us) — open AI Agent infrastructure for tool use, memory, execution, and observability.
+- [Gaime AI Agent Arena](https://github.com/Corn-web3/gaimefi) — a production-oriented Base DApp combining token launch workflows with an AI Agent competition layer.
+- [Technical impact record](https://cornhan.com/impact) — registered software works, full-stack systems, and documented engineering outcomes.
+- [Selected engineering projects](https://cornhan.com/#projects) — representative work across AI Agents, real-time trading, Web3, and enterprise systems.
 
-📫 **Get in touch:** [ujcxiigmcjx@gmail.com](mailto:ujcxiigmcjx@gmail.com)
-🔗 **Connect on LinkedIn:** [linkedin.com/in/corn-web3](https://www.linkedin.com/in/corn-web3)
+## Research and independent coverage
+
+- [Architecture Design of a Decentralized Social Network for Web3.0](https://cornhan.com/publications)
+- [Financial Innovation and Risk Regulation of Cryptocurrencies Driven by Smart Contracts](https://ojs.s-p.sg/index.php/bdai/article/view/35272)
+- [TechBullion: Cross-Terminal FinTech Innovation](https://techbullion.com/pengpeng-han-web-technology-development-expert-pioneers-a-new-paradigm-of-cross-terminal-fintech-via-technological-innovation/)
+- [IT168: Enterprise Web Component Engine](https://software.it168.com/a2026/0104/6912/000006912700.shtml)
+
+## Current technical agenda
+
+My current focus is making AI agents dependable in real production environments: explicit security boundaries, observable execution, reliable tool use, measurable performance, and human-readable decisions. I am especially interested in systems where AI must operate alongside real-time data, financial workflows, and Web3 infrastructure.
+
+## Identity note
+
+Earlier public GitHub activity may appear under [@CornHpp](https://github.com/CornHpp). The canonical professional profile and current identity reference are maintained at [cornhan.com/media](https://cornhan.com/media).
